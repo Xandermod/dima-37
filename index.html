@@ -91,7 +91,6 @@ h1{font:800 clamp(32px,8.4vw,62px)/1.06 var(--hd);letter-spacing:-.02em;max-widt
 .stat b{font:400 13px var(--px);color:var(--gd);text-align:right}
 .stat.hot i{background:repeating-linear-gradient(90deg,var(--pk) 0 10px,#c21a63 10px 12px)}
 .stat.hot b{color:var(--pk)}
-.seen .stat i{animation:fill 1.3s steps(13) var(--d,0s) both}
 /* cards */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:20px;margin-top:30px;padding:4px}
 .ach{--c:#25253c;background:var(--panel);padding:18px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:start;cursor:pointer}
@@ -100,8 +99,6 @@ h1{font:800 clamp(32px,8.4vw,62px)/1.06 var(--hd);letter-spacing:-.02em;max-widt
 .ach p{margin:4px 0 0;color:var(--dim);font-size:16px}
 .ach .rew{color:var(--gd);margin-top:10px}
 .ach.locked h3{color:var(--dim)}
-.seen .ach{animation:unlock .5s steps(3) var(--d,0s) both}
-@keyframes unlock{from{opacity:.2;transform:translateY(8px)}}
 .quest{--c:#25253c;background:var(--panel);color:var(--ink);border:0;padding:18px;margin:0;text-align:left;font:inherit;cursor:pointer;display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 16px;align-items:start}
 .box{grid-row:span 3;width:28px;height:28px;border:4px solid var(--cy);margin-top:2px;display:grid;place-items:center}
 .box svg{width:16px;height:14px;visibility:hidden}
@@ -203,32 +200,32 @@ h1{font:800 clamp(32px,8.4vw,62px)/1.06 var(--hd);letter-spacing:-.02em;max-widt
   <div class="xp"><span class="px">ОПЫТ</span><div class="bar pxb"><i></i></div><b class="px">MAX</b></div>
 </section>
 
-<section class="band watch">
+<section class="band">
   <div class="wrap">
     <h2>Характеристики персонажа</h2>
     <p class="sub">Проверено годами: все показатели на максимуме, а некоторые даже выше.</p>
     <div class="stats">
-      <div class="stat" style="--d:0s"><span>Доброта</span><div class="bar pxb"><i></i></div><b>MAX</b></div>
-      <div class="stat" style="--d:.12s"><span>Чувство юмора</span><div class="bar pxb"><i></i></div><b>MAX</b></div>
-      <div class="stat" style="--d:.24s"><span>Сила духа</span><div class="bar pxb"><i></i></div><b>MAX</b></div>
-      <div class="stat" style="--d:.36s"><span>Харизма</span><div class="bar pxb"><i></i></div><b>MAX</b></div>
-      <div class="stat" style="--d:.48s"><span>Надёжность</span><div class="bar pxb"><i></i></div><b>MAX</b></div>
-      <div class="stat hot" style="--d:.6s"><span>Крутость</span><div class="bar pxb"><i></i></div><b>999</b></div>
+      <div class="stat"><span>Доброта</span><div class="bar"><i></i></div><b>MAX</b></div>
+      <div class="stat"><span>Чувство юмора</span><div class="bar"><i></i></div><b>MAX</b></div>
+      <div class="stat"><span>Сила духа</span><div class="bar"><i></i></div><b>MAX</b></div>
+      <div class="stat"><span>Харизма</span><div class="bar"><i></i></div><b>MAX</b></div>
+      <div class="stat"><span>Надёжность</span><div class="bar"><i></i></div><b>MAX</b></div>
+      <div class="stat hot"><span>Крутость</span><div class="bar"><i></i></div><b>999</b></div>
     </div>
   </div>
 </section>
 
-<section class="band watch">
+<section class="band">
   <div class="wrap">
     <h2>Достижения разблокированы</h2>
     <p class="sub">Собраны за все пройденные уровни. Нажми на любое.</p>
     <div class="grid">
-      <article class="ach pxb" style="--d:0s"><svg class="pxl" aria-hidden="true"><use href="#trophy"/></svg><div><h3>Лучший брат</h3><p>Выдаётся за то, что ты всегда рядом, когда это важно.</p><p class="rew px">+500 XP</p></div></article>
-      <article class="ach pxb" style="--d:.1s"><svg class="pxl" aria-hidden="true"><use href="#trophy"/></svg><div><h3>Ещё один год пройден</h3><p>Без сохранений и подсказок. Чисто на скилле.</p><p class="rew px">+365 XP</p></div></article>
-      <article class="ach pxb" style="--d:.2s"><svg class="pxl" aria-hidden="true"><use href="#trophy"/></svg><div><h3>Душа компании</h3><p>Там, где ты, всегда смешно и тепло.</p><p class="rew px">+300 XP</p></div></article>
-      <article class="ach pxb" style="--d:.3s"><svg class="pxl" aria-hidden="true"><use href="#trophy"/></svg><div><h3>Мастер поддержки</h3><p>Находишь нужные слова в нужный момент.</p><p class="rew px">+300 XP</p></div></article>
-      <article class="ach pxb" style="--d:.4s"><svg class="pxl" aria-hidden="true"><use href="#trophy"/></svg><div><h3>Легенда семьи</h3><p>Редкое достижение. Есть только у тебя.</p><p class="rew px">+1000 XP</p></div></article>
-      <article class="ach locked pxb" style="--d:.5s"><svg class="pxl" aria-hidden="true"><use href="#lock"/></svg><div><h3>Секретное достижение</h3><p>Откроется в этом году. Мы уже уверены, что оно будет крутым.</p><p class="rew px">??? XP</p></div></article>
+      <article class="ach pxb"><svg class="pxl" aria-hidden="true"><use href="#trophy"/></svg><div><h3>Лучший брат</h3><p>Выдаётся за то, что ты всегда рядом, когда это важно.</p><p class="rew px">+500 XP</p></div></article>
+      <article class="ach pxb"><svg class="pxl" aria-hidden="true"><use href="#trophy"/></svg><div><h3>Ещё один год пройден</h3><p>Без сохранений и подсказок. Чисто на скилле.</p><p class="rew px">+365 XP</p></div></article>
+      <article class="ach pxb"><svg class="pxl" aria-hidden="true"><use href="#trophy"/></svg><div><h3>Душа компании</h3><p>Там, где ты, всегда смешно и тепло.</p><p class="rew px">+300 XP</p></div></article>
+      <article class="ach pxb"><svg class="pxl" aria-hidden="true"><use href="#trophy"/></svg><div><h3>Мастер поддержки</h3><p>Находишь нужные слова в нужный момент.</p><p class="rew px">+300 XP</p></div></article>
+      <article class="ach pxb"><svg class="pxl" aria-hidden="true"><use href="#trophy"/></svg><div><h3>Легенда семьи</h3><p>Редкое достижение. Есть только у тебя.</p><p class="rew px">+1000 XP</p></div></article>
+      <article class="ach locked pxb"><svg class="pxl" aria-hidden="true"><use href="#lock"/></svg><div><h3>Секретное достижение</h3><p>Откроется в этом году. Мы уже уверены, что оно будет крутым.</p><p class="rew px">??? XP</p></div></article>
     </div>
   </div>
 </section>
@@ -325,7 +322,6 @@ root.classList.add('js', 'lock');
 const $ = s => document.querySelector(s);
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const boot = $('#boot');
-let watched = false;
 
 $('#start').addEventListener('click', () => {
   if (boot.classList.contains('out')) return;
@@ -516,11 +512,6 @@ function go(){
   setTimeout(() => boom(innerWidth * .15, innerHeight * .25, 40), 350);
   setTimeout(() => boom(innerWidth * .85, innerHeight * .25, 40), 650);
   buzz([40, 60, 90]);
-  if (!watched && 'IntersectionObserver' in window) {
-    watched = true;
-    const seenObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('seen'); seenObs.unobserve(e.target); } }), {rootMargin: '0px 0px 60px 0px'});
-    document.querySelectorAll('.watch').forEach(el => seenObs.observe(el));
-  }
 }
 
 /* ----- achievements and quests ----- */
